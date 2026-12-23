@@ -8,7 +8,7 @@ terraform {
     }
   }
 
-# edit the "bucket -" and "region -" to appropriate value
+  # edit the "bucket -" and "region -" to appropriate value
   backend "s3" {
     bucket       = "charlie-bucket-2026-dec-8"
     key          = "actions/state"
