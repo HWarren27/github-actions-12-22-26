@@ -8,10 +8,11 @@ terraform {
     }
   }
 
+# edit the "bucket -" and "region -" to appropriate value
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "charlie-bucket-2026-dec-8"
     key          = "actions/state"
-    region       = "us-east-2"
+    region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
   }
